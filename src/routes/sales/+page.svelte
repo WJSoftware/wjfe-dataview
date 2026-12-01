@@ -1,6 +1,6 @@
 <script lang="ts">
-    import WjDataView, { defineData } from '$lib/WjDataView/WjDataView.svelte';
-    import WjDataViewTheme from '$lib/WjDataViewTheme/WjDataViewTheme.svelte';
+    import WjDataView, { defineData } from '#lib/WjDataView/WjDataView.svelte';
+    import WjDataViewTheme from '#lib/WjDataViewTheme/WjDataViewTheme.svelte';
     import AllColumnsDropdown from '../../demolib/AllColumnsDropdown.svelte';
     import EditInGitHub from '../../demolib/EditInGitHub.svelte';
     import { globalOptions } from '../../demolib/GlobalOptions.svelte.js';
@@ -17,7 +17,6 @@
     import FirstLevelInfo from './FirstLevelInfo.svelte';
     import SecondLevelInfo from './SecondLevelInfo.svelte';
     import ThirdLevelInfo from './ThirdLevelInfo.svelte';
-    import Toolbar from './Toolbar.svelte';
 
     type Props = {
         data: PageData;

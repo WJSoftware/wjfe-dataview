@@ -1,3 +1,4 @@
+<script lang="ts"></script>
 <div class="offcanvas offcanvas-end bg-info bg-glass" id="helpCanvas" data-bs-backdrop="false">
     <div class="offcanvas-header">
         <h3 class="offcanvas-title">WjDataView</h3>

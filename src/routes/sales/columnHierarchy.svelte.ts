@@ -1,4 +1,4 @@
-import { CrossSynchronizer, crossVisualSync } from "$lib/cross-sync/CrossSynchronizer.svelte.js";
+import { CrossSynchronizer, crossVisualSync } from "#lib/cross-sync/CrossSynchronizer.svelte.js";
 import type { GeoSale, GeoSaleByCity, GeoSaleByCountry, GeoSaleColumn } from "../../data-models.js";
 import type { HeaderColumn } from "../../demolib/HeaderCell.svelte";
 import { amountFormatterFactory, currencyFormatter, fractionFormatter } from "../../demolib/numberFormatters.js";

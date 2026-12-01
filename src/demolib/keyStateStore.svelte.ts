@@ -1,4 +1,4 @@
-import { browser } from "$app/environment";
+import { browser } from '$app/env';
 
 export class KeyStateStore {
     #shift = $state(false);
@@ -7,8 +7,8 @@ export class KeyStateStore {
 
     constructor() {
         if (browser) {
-            window.addEventListener('keydown', ev => this.#updateKeyStates(ev));
-            window.addEventListener('keyup', ev => this.#updateKeyStates(ev));
+            window.addEventListener('keydown', (ev) => this.#updateKeyStates(ev));
+            window.addEventListener('keyup', (ev) => this.#updateKeyStates(ev));
         }
     }
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { combineClasses } from "$lib/utils.js";
+    import { combineClasses } from "#lib/utils.js";
     import type { Snippet } from "svelte";
     import FavMenuItem from "./FavMenuItem.svelte";
 

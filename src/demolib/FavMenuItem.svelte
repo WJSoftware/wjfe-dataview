@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { nextControlId } from "$lib/utils.js";
+    import { nextControlId } from "#lib/utils.js";
     import type { Snippet } from "svelte";
 
     type Props = {

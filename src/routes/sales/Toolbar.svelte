@@ -9,8 +9,8 @@
 </script>
 
 <script lang="ts">
-    import { nextControlId } from '$lib/utils.js';
-    import { GridLines, type GridLinesEnum, type WjDataViewProps } from '$lib/WjDataView/WjDataView.svelte';
+    import { nextControlId } from '#lib/utils.js';
+    import { GridLines, type GridLinesEnum, type WjDataViewProps } from '#lib/WjDataView/WjDataView.svelte';
     import type { Snippet } from 'svelte';
 
     type Props = {

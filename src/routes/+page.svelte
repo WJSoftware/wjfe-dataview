@@ -2,8 +2,8 @@
     import { goto } from '$app/navigation';
     import { resolve } from '$app/paths';
     import { page } from '$app/state';
-    import WjDataView, { type WjDvRow } from '$lib/WjDataView/WjDataView.svelte';
-    import WjDataViewTheme from '$lib/WjDataViewTheme/WjDataViewTheme.svelte';
+    import WjDataView, { type WjDvRow } from '#lib/WjDataView/WjDataView.svelte';
+    import WjDataViewTheme from '#lib/WjDataViewTheme/WjDataViewTheme.svelte';
     import type { Person } from '../data-models.js';
     import AllColumnsDropdown from '../demolib/AllColumnsDropdown.svelte';
     import { demoOptions } from '../demolib/demoOptions.svelte.js';
@@ -131,7 +131,7 @@
         if ((page.url.searchParams.get('records') ?? 400) == records) {
             return;
         }
-        const url = new URL(page.url);
+        const url = new URL(page.url.toString());
         url.searchParams.set('records', records.toString());
         goto(url);
     }
@@ -207,7 +207,7 @@ import &#123; WjDataView &#125; from '@wjfe/dataview';</pre>
                         <button
                             type="button"
                             class="btn btn-sm btn-neutral"
-                            onclick={() => (ctx.row.wjdv.expanded = !ctx.row.wjdv.expanded)}
+                            onclick={() => ctx.row.wjdv.expanded = !ctx.row.wjdv.expanded}
                             aria-label={ctx.row.wjdv.expanded ? 'contract' : 'expand'}
                         >
                             <i class="bi bi-chevron-bar-{ctx.row.wjdv.expanded ? 'contract' : 'expand'}"></i>
@@ -251,9 +251,7 @@ import &#123; WjDataView &#125; from '@wjfe/dataview';</pre>
                             </p>
                             <p>
                                 To see an actual data drill-down scenario, visit the
-                                <a href={resolve('/sales')}>
-                                    sales demo page
-                                </a>.
+                                <a href={resolve('sales')}>sales demo page</a>.
                             </p>
                         </div>
                     </div>
