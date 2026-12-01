@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { base } from "$app/paths";
+    import { resolve } from "$app/paths";
     import pkgJson from 'packageJson';
     import pkgLockJson from 'packageLockJson';
     import { onMount, type Snippet } from "svelte";
@@ -26,16 +26,18 @@
             aria-controls="nbCollapsible"
             aria-expanded="false"
             aria-label="Toggle navigation"
+        ><span class="navbar-toggler-icon"></span></button>
+
+        <div
+            class="collapse navbar-collapse"
+            id="nbCollapsible"
         >
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="nbCollapsible">
             <ul class="navbar-nav">
                 <li class="nav-item">
-                    <a href={base} class="nav-link">Overview (Home)</a>
+                    <a href={resolve('/')} class="nav-link">Overview (Home)</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{base}/sales" class="nav-link">Data Drilldown Demo</a>
+                    <a href="{resolve('sales')}" class="nav-link">Data Drilldown Demo</a>
                 </li>
             </ul>
             <div class="d-flex flex-row flex-nowrap gap-1 ms-auto align-items-baseline">
@@ -80,17 +82,17 @@
                         <img src="https://svelte.dev/favicon.png" alt="" class="footer-logo" />
                     </a>
                 </div>
-                <div class="col d-none d-lg-block">
-                    WjDataView only works with Svelte v5
-                </div>
-                <div class="col d-lg-none">
-                    Svelve v5 <strong>only!</strong>
-                </div>
+
+                <div class="col d-none d-lg-block">WjDataView only works with Svelte v5</div>
+                <div class="col d-lg-none">Svelve v5 <strong>only!</strong></div>
+                <div class="col-auto">{pkgJson.name} <strong>v{pkgJson.version}</strong></div>
+
                 <div class="col-auto">
-                    {pkgJson.name} <strong>v{pkgJson.version}</strong>
-                </div>
-                <div class="col-auto">
-                    svelte <strong>v{pkgLockJson.packages['node_modules/svelte'].version}</strong>
+                    svelte
+
+                    <strong>
+                        v{pkgLockJson.packages['node_modules/svelte'].version}
+                    </strong>
                 </div>
             </div>
         </div>

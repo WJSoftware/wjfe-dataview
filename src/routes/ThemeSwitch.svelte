@@ -13,7 +13,7 @@
 </script>
 
 <script lang="ts">
-    import { combineClasses } from "$lib/utils.js";
+    import { combineClasses } from "#lib/utils.js";
     import { fly } from "svelte/transition";
 
     type DetectedThemeOption = EffectiveThemeOption | null;

@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/svelte';
 import { createRawSnippet, flushSync } from 'svelte';
 import { describe, expect, test, vi } from 'vitest';
 import WjDataView, { defineData, GridLines, type ColAlignment, type ControlColumn, type DataCellContext, type GridLinesEnum, type PropSpreadingTarget, type WjDvColumn, type WjDvRow } from './WjDataView.svelte';
-import { CrossSynchronizer, crossVisualSync } from '$lib/cross-sync/CrossSynchronizer.svelte.js';
+import { CrossSynchronizer, crossVisualSync } from '#lib/cross-sync/CrossSynchronizer.svelte.js';
 
 describe('WjDataView', () => {
     describe('Initial Render', () => {

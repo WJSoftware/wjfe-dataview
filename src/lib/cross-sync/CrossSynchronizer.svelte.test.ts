@@ -1,6 +1,6 @@
 import { describe, test, expect, beforeEach, vi } from 'vitest';
 import { CrossSynchronizer, crossVisualSync } from './CrossSynchronizer.svelte';
-import type { WjDvColumn } from "$lib/WjDataView/WjDataView.svelte";
+import type { WjDvColumn } from "#lib/WjDataView/WjDataView.svelte";
 import { CrossSync } from './CrossSync.svelte.js';
 
 describe('CrossSynchronizer', () => {

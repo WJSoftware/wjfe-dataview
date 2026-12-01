@@ -1,3 +1,6 @@
+<script lang="ts">
+    
+</script>
 <div class="offcanvas offcanvas-end bg-info bg-glass" id="thirdLevelCanvas" data-bs-backdrop="false">
     <div class="offcanvas-header">
         <h3 class="offcanvas-title">Worldwide Sales Rollup Demo</h3>

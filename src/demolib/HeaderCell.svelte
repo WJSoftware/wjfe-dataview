@@ -1,4 +1,4 @@
-<script module>
+<script lang="ts" module>
     export type HeaderColumn<
         TRow extends Record<string, any> = {},
         TCol extends Record<string, any> = {},
@@ -25,8 +25,8 @@
     lang="ts"
     generics="TRow extends Record<string, any> = {}, TCol extends Record<string, any> = {}"
 >
-    import { combineClasses, nextControlId } from '$lib/utils.js';
-    import type { ColAlignment, WjDvColumn } from '$lib/WjDataView/WjDataView.svelte';
+    import { combineClasses, nextControlId } from '#lib/utils.js';
+    import type { ColAlignment, WjDvColumn } from '#lib/WjDataView/WjDataView.svelte';
     import FavButtonMenuItem from './FavButtonMenuItem.svelte';
     import FavMenuItem from './FavMenuItem.svelte';
     import GlassyDropdownMenu from './GlassyDropdownMenu.svelte';

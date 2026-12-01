@@ -1,4 +1,4 @@
-import type { WjDvColumn } from "$lib/WjDataView/WjDataView.svelte";
+import type { WjDvColumn } from "#lib/WjDataView/WjDataView.svelte";
 import { CrossSync } from "./CrossSync.svelte.js";
 
 /**

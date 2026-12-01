@@ -3,7 +3,7 @@
 </script>
 
 <script lang="ts">
-    import { nextControlId } from '$lib/utils.js';
+    import { nextControlId } from '#lib/utils.js';
 
     type Props = {
         columns: Column[];

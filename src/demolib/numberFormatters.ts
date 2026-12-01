@@ -1,4 +1,4 @@
-import { browser } from "$app/environment";
+import { browser } from '$app/env';
 
 export const currencyFormatter = new Intl.NumberFormat(browser ? navigator?.language : undefined, {
     style: 'currency',

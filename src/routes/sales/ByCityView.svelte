@@ -1,5 +1,5 @@
 <script lang="ts">
-    import WjDataView, { defineData, GridLines } from "$lib/WjDataView/WjDataView.svelte";
+    import WjDataView, { defineData, GridLines } from "#lib/WjDataView/WjDataView.svelte";
     import type { GeoSalesResult } from "../../data-models.js";
     import AllColumnsDropdown from "../../demolib/AllColumnsDropdown.svelte";
     import { globalOptions } from "../../demolib/GlobalOptions.svelte.js";

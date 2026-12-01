@@ -28,21 +28,21 @@
 		"svelte": "^5.0.0"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^3.0.5",
-		"@sveltejs/kit": "^2.9.1",
-		"@sveltejs/package": "^2.3.7",
+		"@sveltejs/adapter-static": "^4.0.0",
+		"@sveltejs/kit": "^3.0.0",
+		"@sveltejs/package": "^3.0.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.0",
 		"@testing-library/svelte": "^5.2.3",
 		"@types/node": "^26.2.0",
 		"gh-pages": "^6.1.1",
-		"jsdom": "^30.0.1",
+		"jsdom": "^31.0.1",
 		"publint": "^0.3.24",
 		"sass": "^1.81.0",
-		"svelte-check": "^4.1.1",
+		"svelte-check": "^4.7.5",
 		"tslib": "^2.7.0",
 		"typescript": "^6.0.3",
 		"vite": "^8.2.2",
-		"vitest": "^4.1.11"
+		"vitest": "^5.1.2"
 	},
 	"repository": {
 		"type": "git",
@@ -66,5 +66,9 @@
 	"homepage": "https://wjsoftware.github.io/wjfe-dataview/",
 	"svelte": "./dist/index.js",
 	"types": "./dist/index.d.ts",
-	"type": "module"
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	}
 }
